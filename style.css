@@ -14,7 +14,6 @@ p{
     font-style: oblique;
     margin-left: 35px;
 }
-
 body{
     background-color: rgba(141, 154, 205, 0.32);
 }
@@ -64,3 +63,7 @@ li {
   text-decoration: underline;
 }
 
+.bilder {
+  margin-right: 20%;
+
+}
