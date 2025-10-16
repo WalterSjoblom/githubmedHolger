@@ -1,39 +1,47 @@
-
-h1{ 
-    color:rgb(37, 46, 72);
-    font-family:Georgia, 'Times New Roman', Times, serif;
+h1{
+  color:rgb(37, 46, 72);
+  font-family:Georgia, 'Times New Roman', Times, serif;
 }
+
 .rubrik{
 margin-left: 35px;
 font-size:larger;
 }
 
 p{
-    color: rgb(38, 22, 70);
-    font-weight: 600;
-    font-size: large; 
-    font-style: oblique;
-    margin-left: 35px;
-}
-body{
-    background-color: rgba(141, 154, 205, 0.32);
+  color: rgb(38, 22, 70);
+  font-weight: 600;
+  font-size: large; 
+  font-style: oblique;
+  margin-left: 35px;
 }
 
+body{
+  background-color: rgba(141, 154, 205, 0.32);
+  background-image: url("Åva.jpeg");
+  background-repeat: no-repeat;   
+  background-size:460px auto;
+  background-position: calc(100% - 160px) 33%;
+}
+
+.text-om-mig{
+margin-left: 20px;
+}
 img{
-width: 43vb;        /* gör att den krymper på små skärmar */
-  height: 40vh;     /* gör att den inte blir högre än skärmen */
-  border: 2px solid #000; /* svart ram runt bilden */
-  border-radius: 10px;   /* rundade hörn */
-  box-shadow: 0 4px 12px rgba(0,0,0,0.5); /* snygg skugga */
+width: 43vb;   
+  height: 40vh;  
+  border: 2px solid #000; 
+  border-radius: 10px;  
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5); 
   margin-left: 8vb;
 }
 p {
     margin-right: 40px; 
     font-weight: 600;
+    font-size: x-large;
 }
 
 ul {
-  list-style-type: none;
   padding: 0;
   margin-left: 20px;
   border-bottom: 2px
@@ -65,13 +73,4 @@ li {
 .menu-item:hover {
   background-color: rgb(224, 224, 224);
   text-decoration: underline;
-}
-
-.bilder {
-  margin-right: 20%;
-
-}
-
-.minlista{
-
 }

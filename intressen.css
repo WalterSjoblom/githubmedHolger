@@ -1,6 +1,6 @@
-h1{ 
-    color:rgb(37, 46, 72);
-    font-family:Georgia, 'Times New Roman', Times, serif;
+h1 {
+  color:rgb(37, 46, 72);
+  font-family:Georgia, 'Times New Roman', Times, serif;
 }
 .rubrik{
 margin-left: 35px;
@@ -19,29 +19,13 @@ body{
 }
 
 img{
-width: 60vb;       
-  height: 40vh;   
+  width: 90vh;    
+  height: 55vh;
   border: 2px solid #000;
   border-radius: 10px;  
   box-shadow: 0 4px 12px rgba(0,0,0,0.5); 
   position: absolute;
-  right: 7%;
-}
-p {
-    margin-right: 40px; 
-    font-weight: 600;
-}
-
-ul {
-  list-style-type: none;
-  padding: 0;
-  margin-left: 20px;
-  border-bottom: 2px
-}
-
-li {
-  padding: 8px;
-  border-bottom: 1px solid #ddd;
+  left:7%;
 }
 
 .menu {
@@ -69,11 +53,15 @@ li {
 
 .gymruta {
   position: relative; 
-  background-color: rgb(156, 166, 221);
+  background-color: rgb(161, 169, 215);
   padding: 20px;
   border-radius: 10px;
-  width: 70vb;
-  height: 50hb;
+  width: 300px;
+  height: 300px;
+  text-align:center;
+  margin-left:20px;
+  font-size: 17px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
 }
 
 .gymruta .tooltip {
@@ -95,4 +83,17 @@ li {
 .gymruta h2:hover + .tooltip,
 .gymruta p:hover + .tooltip {
   display: block;
+}
+
+.nrtvå{
+  display: flex; 
+  gap: 20px;
+  justify-content: flex-start; 
+  flex-wrap: nowrap;   
+  width: 1000px;
+  margin-left:10px;
+} 
+
+.intressen{
+  width: 70vh
 }
