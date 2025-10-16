@@ -1,11 +1,47 @@
 h1{ 
     color:rgb(37, 46, 72);
-    font-family:Georgia, 'Times New Roman', Times, serif
+    font-family:Georgia, 'Times New Roman', Times, serif;
 }
 .rubrik{
 margin-left: 35px;
 font-size:larger;
+}
 
+p{
+    color: rgb(38, 22, 70);
+    font-weight: 600;
+    font-size: large; 
+    font-style: oblique;
+    margin-left: 35px;
+}
+body{
+    background-color: rgba(141, 154, 205, 0.32);
+}
+
+img{
+width: 60vb;       
+  height: 40vh;   
+  border: 2px solid #000;
+  border-radius: 10px;  
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5); 
+  position: absolute;
+  right: 7%;
+}
+p {
+    margin-right: 40px; 
+    font-weight: 600;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin-left: 20px;
+  border-bottom: 2px
+}
+
+li {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
 }
 
 .menu {
@@ -13,6 +49,8 @@ font-size:larger;
   height: 7vh;
   width: 100%;
   margin: auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-radius: 0 0 8px 8px;
 }
 
 .menu-item {
@@ -29,8 +67,32 @@ font-size:larger;
   text-decoration: underline;
 }
 
+.gymruta {
+  position: relative; 
+  background-color: rgb(156, 166, 221);
+  padding: 20px;
+  border-radius: 10px;
+  width: 70vb;
+  height: 50hb;
+}
 
-body{
-    background-color: rgba(141, 154, 205, 0.32);
+.gymruta .tooltip {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;            
+  margin-top: 5px;   
+  background-color: rgb(156, 166, 221);
+  color: black;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 20px;
+  white-space: nowrap;
+  z-index: 100;
+}
 
+
+.gymruta h2:hover + .tooltip,
+.gymruta p:hover + .tooltip {
+  display: block;
 }

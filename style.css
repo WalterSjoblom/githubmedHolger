@@ -1,6 +1,4 @@
-body{
-  background-image: url(Gabbe.jpg);
-}
+
 h1{ 
     color:rgb(37, 46, 72);
     font-family:Georgia, 'Times New Roman', Times, serif;
@@ -22,11 +20,12 @@ body{
 }
 
 img{
-width: 40%;        /* gör att den krymper på små skärmar */
+width: 43vb;        /* gör att den krymper på små skärmar */
   height: 40vh;     /* gör att den inte blir högre än skärmen */
   border: 2px solid #000; /* svart ram runt bilden */
   border-radius: 10px;   /* rundade hörn */
   box-shadow: 0 4px 12px rgba(0,0,0,0.5); /* snygg skugga */
+  margin-left: 8vb;
 }
 p {
     margin-right: 40px; 
@@ -50,6 +49,8 @@ li {
   height: 7vh;
   width: 100%;
   margin: auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-radius: 0 0 8px 8px;
 }
 
 .menu-item {
